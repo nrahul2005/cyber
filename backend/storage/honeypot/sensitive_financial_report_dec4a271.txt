@@ -1,0 +1,4 @@
+CONFIDENTIAL DATA
+Generated: 2026-03-01T15:43:08.551505Z
+Bank Account: 100200300400
+Private Token: hp_live_trap_credential

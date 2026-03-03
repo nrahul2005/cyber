@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-03-01T15:56:46.325586",
+  "encrypted_files_count": 1,
+  "encrypted_files": [
+    {
+      "id": 1,
+      "owner_id": 1,
+      "original_filename": "download.jpg",
+      "encrypted_path": "C:\\Users\\ELCOT\\OneDrive\\Desktop\\cyber\\backend\\storage\\encrypted\\81d73bd075974210b856404e4bace320_download.jpg.enc",
+      "created_at": "2026-03-01T15:44:19.816068"
+    }
+  ],
+  "security_config": {
+    "risk_alert_threshold": 70,
+    "lockout_threshold": 5,
+    "lockout_minutes": 30,
+    "login_rate_limit_per_5m": 10,
+    "allowed_countries": "US,CA"
+  }
+}
